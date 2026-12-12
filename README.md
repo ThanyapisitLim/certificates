@@ -24,6 +24,9 @@ Certificates/
 | GCP Data Lake and Data Warehouse | [PDF](./pdf/GCP%20Data%20Lake%20and%20Data%20Warehouse.pdf) | [PNG](./png/GCP%20Data%20Lake%20and%20Data%20Warehouse.png) |
 | KKP Internship Certificate | [PDF](./pdf/KKP%20Internship%20Certificate.pdf) | [PNG](./png/KKP%20Internship%20Certificate.png) |
 | NTU Hackathon | [PDF](./pdf/NTU%20Hackathon.pdf) | [PNG](./png/NTU%20Hackathon.png) |
+| U-Hackathon 2026, AI Track (u-topia) | [PDF](./pdf/Thanyapisit%20Limpakanon.pdf) | [PNG](./png/Thanyapisit%20Limpakanon.png) |
+| Young iOS Developer Hackathon 2026 (Volunteer) | [PDF](./pdf/Young%20iOS%20Developer%20Hackathon%202026%20Volunteer.pdf) | [PNG](./png/Young%20iOS%20Developer%20Hackathon%202026%20Volunteer.png) |
+| Full Stack Web App with Next.js, React, Prisma ORM and Database | [PDF](./pdf/Full%20Stack%20Web%20App%20with%20Next.js.pdf) | [PNG](./png/Full%20Stack%20Web%20App%20with%20Next.js.png) |
 
 ## ℹ️ Notes
 
